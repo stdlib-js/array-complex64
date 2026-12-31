@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-21)
+## Unreleased (2026-12-31)
+
+<section class="bug-fixes">
+
+### Bug Fixes
+
+-   [`2904c66`](https://github.com/stdlib-js/stdlib/commit/2904c6600473492b685d45e4eeab7e13ea2febd9) - interpolate original argument in error message [(#18075)](https://github.com/stdlib-js/stdlib/pull/18075)
+
+</section>
+
+<!-- /.bug-fixes -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`2904c66`](https://github.com/stdlib-js/stdlib/commit/2904c6600473492b685d45e4eeab7e13ea2febd9) - **fix:** interpolate original argument in error message [(#18075)](https://github.com/stdlib-js/stdlib/pull/18075) _(by Ankush Garg, Athan Reines)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`78ad2fa`](https://github.com/stdlib-js/stdlib/commit/78ad2fa5dbb12ce808dec93197d5343745ff91b8) - **docs:** normalize trailing newlines in REPL help texts [(#16420)](https://github.com/stdlib-js/stdlib/pull/16420) _(by Philipp Burckhardt)_
 -   [`a1d379b`](https://github.com/stdlib-js/stdlib/commit/a1d379b12e1bf2bc546f670ab522cacf92fc1682) - **docs:** update related packages sections [(#14735)](https://github.com/stdlib-js/stdlib/pull/14735) _(by stdlib-bot)_
@@ -34,8 +45,9 @@
 
 ### Contributors
 
-A total of 4 people contributed to this release. Thank you to the following contributors:
+A total of 5 people contributed to this release. Thank you to the following contributors:
 
+-   Ankush Garg
 -   Athan Reines
 -   Karan Anand
 -   Philipp Burckhardt
